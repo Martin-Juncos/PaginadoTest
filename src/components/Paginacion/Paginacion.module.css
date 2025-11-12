@@ -1,0 +1,14 @@
+.currPage {
+  background-color: rgb(50, 50, 50);
+  color: azure;
+  height: 35px;
+  width: 35px;
+}
+.button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  height: 30px;
+}
+
